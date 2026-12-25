@@ -5,7 +5,8 @@ Projeto de banco de dados que transforma uma planilha de vendas em um modelo rel
 **App online:** https://projetothaiveira.streamlit.app/
 
 ![Dashboard de vendas](dashboard.png)
-
+![SQL ao vivo](dashboard2.png)
+![Modelo de banco](dashboard3.png)
 ## O que o projeto faz
 
 - Modela os dados de 4.384 pedidos (2021) em um banco relacional normalizado.
